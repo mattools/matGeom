@@ -151,6 +151,8 @@
 \shortcut gen
 \color #008000
 \end_index
+\spellchecker_ignore english MatGeom
+\spellchecker_ignore english Matlab
 \secnumdepth 3
 \tocdepth 1
 \paragraph_separation indent
@@ -192,7 +194,7 @@ Matlab Geometry
 \end_inset
 
 ) library provides a collection of functions for geometric computing within the Matab environment.
- It is organised in several modules,
+ It is organized in several modules,
  devoted to generic computations in 2D or 3D,
  polylines and polygons operators,
  3D meshes operators,
@@ -965,11 +967,11 @@ http://github.com/mattools/matGeom
 \end_layout
 
 \begin_layout Section
-Library organisation
+Library organization
 \end_layout
 
 \begin_layout Standard
-The library is organised into several modules:
+The library is organized into several modules:
 \end_layout
 
 \begin_layout Description
@@ -1080,7 +1082,7 @@ The
 \series bold
 obsolete
 \series default
- directory contains functions that were developped in previous versions of the library,
+ directory contains functions that were developed in previous versions of the library,
  and that are kept to facilitate the transition from older versions.
 \end_layout
 
@@ -1285,7 +1287,7 @@ Getting help
 \end_layout
 
 \begin_layout Standard
-The user manuel (this document) provides an overview of the library,
+The user manual (this document) provides an overview of the library,
  and a short description of most functions.
  
 \end_layout
@@ -1501,7 +1503,7 @@ References
 If you use MatGeom for your research,
  please be kind enough to cite the following article 
 \begin_inset CommandInset citation
-LatexCommand citet
+LatexCommand citep
 key "Legland_2025_SoftwareX"
 literal "false"
 
@@ -3445,7 +3447,7 @@ cartesianLine
 \end_layout
 
 \begin_layout Standard
-Creates a straight line from cartesian equation coefficients.
+Creates a straight line from Cartesian equation coefficients.
 \end_layout
 
 \begin_layout Minisec
@@ -4471,7 +4473,33 @@ on line
 \end_layout
 
 \begin_layout Standard
-Projects of a point orthogonally onto a line.
+Computes the orthogonal projection
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+orthogonal projection
+\end_layout
+
+\end_inset
+
+ of a point onto a line.
 \end_layout
 
 \begin_layout Minisec
@@ -5829,7 +5857,7 @@ ellipseCartesianCoefficients
 \end_layout
 
 \begin_layout Standard
-Computes the coefficients of the cartesian equation of an ellipse.
+Computes the coefficients of the Cartesian equation of an ellipse.
  Can be used for computing result of affine transform applied on an ellipse.
 \end_layout
 
@@ -6018,7 +6046,7 @@ Circle arcs are defined with a
 \begin_inset Formula $1\times5$
 \end_inset
 
- row vector containing center and radius of supprting circle,
+ row vector containing center and radius of supporting circle,
  angle of first point (in degrees) and angular extent (in degrees).
 \end_layout
 
@@ -7244,7 +7272,7 @@ nolink "false"
 
 .
  Applying a transform to a point or a point array requires transposing one of the arrays,
- and taking care of conversion between cartesian and homogeneous coordinates.
+ and taking care of conversion between Cartesian and homogeneous coordinates.
  The transformPoint function (as well as related ones) automatically performs the necessary conversions.
 \end_layout
 
@@ -8413,7 +8441,7 @@ Parametrization
 \begin_layout Standard
 Parametrization associates a position to each point of a polyline,
  or of a polygon boundary.
- Polylines and polygons are parametrized in the following way:
+ Polylines and polygons are parameterized in the following way:
 \end_layout
 
 \begin_layout Itemize
@@ -8438,7 +8466,7 @@ add figure
 \end_layout
 
 \begin_layout Standard
-The parametrization domain for an open polyline is from 
+The parameterization domain for an open polyline is from 
 \begin_inset Formula $0$
 \end_inset
 
@@ -8827,7 +8855,7 @@ Computes the centroid
 \begin_inset Index gen
 range none
 pageformat default
-status open
+status collapsed
 
 \begin_layout Plain Layout
 
@@ -11696,7 +11724,7 @@ nolink "false"
 \begin_inset Formula $v_{1}$
 \end_inset
 
- as the vertex with the lower index (the convention is used withn MatGeom).
+ as the vertex with the lower index (this is the convention used within MatGeom).
 \end_layout
 
 \begin_layout Standard
@@ -12271,8 +12299,70 @@ literal "false"
 .
  Several functions are provided to generate graphs corresponding to Voronoi diagram of a set of points.
  In particular,
- Centroidal Voronoi Diagrams (CVD),
- or Centroidal Voronoi Tesselations (CVT),
+ Centroidal Voronoi Diagrams
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Centroidal Voronoi Diagram
+\end_layout
+
+\end_inset
+
+
+\begin_inset Index gen
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Voronoi diagram
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+!
+\end_layout
+
+\end_inset
+
+centroidal
+\end_layout
+
+\end_inset
+
+ (CVD),
+ or Centroidal Voronoi Tessellations (CVT),
  correspond to the case where the germs of the diagram are located on the centroids of the Voronoi polygons 
 \begin_inset CommandInset citation
 LatexCommand citep
@@ -12301,7 +12391,7 @@ voronoi2d
 \end_layout
 
 \begin_layout Standard
-Computes a voronoi diagram as a graph structure.
+Computes a Voronoi diagram as a graph structure.
 \end_layout
 
 \begin_layout Minisec
@@ -12321,7 +12411,7 @@ boundedVoronoi2d
 \end_layout
 
 \begin_layout Standard
-Computes the voronoi diagram constrained to a box of a set of germs,
+Computes the Voronoi diagram constrained to a box of a set of germs,
  and return the result as a graph structure (see Figure
 \begin_inset space ~
 \end_inset
@@ -12383,7 +12473,7 @@ boundedCentroidalVoronoi2d
 \end_layout
 
 \begin_layout Standard
-Computes a centroidal Voronoi diagram (or tesselation) 
+Computes a centroidal Voronoi diagram (or tessellation) 
 \series bold
 constrained to a box
 \series default
@@ -12469,7 +12559,7 @@ centroidalVoronoi2d_MC
 \end_layout
 
 \begin_layout Standard
-Computes a centroidal Voronoi diagram (or tesselation) 
+Computes a centroidal Voronoi diagram (or tessellation) 
 \series bold
 constrained to a polygon
 \series default
@@ -13066,7 +13156,7 @@ Filtering operations on valued Graph
 \end_layout
 
 \begin_layout Standard
-These functions adapt classical filtering operators to operate on graphs data stucture.
+These functions adapt classical filtering operators to operate on graphs data structure.
  An array of values associated to the vertices must be provided to the functions.
  The new values are returned as result.
 \end_layout
@@ -14807,7 +14897,7 @@ nolink "false"
 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "subsec:Euler-Angles"
+reference "subsec:Euler-Angles-And-Rotations"
 plural "false"
 caps "false"
 noprefix "false"
@@ -14989,6 +15079,7 @@ plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -15034,13 +15125,65 @@ Spherical coordinates
 \end_layout
 
 \begin_layout Standard
-The two spherical angles used by MatGeom are 1) the co-latitude,
+The two spherical angles used by MatGeom are 1) the co-latitude
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+co-latitude
+\end_layout
+
+\end_inset
+
+,
  corresponding to the angle with the 
 \begin_inset Formula $z$
 \end_inset
 
 -axis,
- and 2) the azimuth (See Fig.
+ and 2) the azimuth
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+azimuth
+\end_layout
+
+\end_inset
+
+ (See Fig.
 \begin_inset space ~
 \end_inset
 
@@ -15384,7 +15527,7 @@ angleSort3d
 \end_layout
 
 \begin_layout Standard
-Sorts 3D coplanar points according to their angles in plane.
+Sorts 3D co-planar points according to their angles in plane.
 \end_layout
 
 \begin_layout Minisec
@@ -15496,7 +15639,33 @@ isCoplanar
 \end_layout
 
 \begin_layout Standard
-Tests for coplanarity of points in 3-space.
+Tests for coplanarity
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+coplanar
+\end_layout
+
+\end_inset
+
+ of points in 3-space.
 \end_layout
 
 \begin_layout Minisec
@@ -16478,7 +16647,33 @@ on line (3D)
 \end_layout
 
 \begin_layout Standard
-Projects a 3D point orthogonally onto a 3D line.
+Compute the result of orthogonal projection
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+orthogonal projection
+\end_layout
+
+\end_inset
+
+ of a 3D point onto a 3D line.
 \end_layout
 
 \begin_layout Minisec
@@ -17602,7 +17797,7 @@ Polygons are represented by
 \end_inset
 
  array of vertex coordinates.
- The behaviour is not specified for 3D polygons with non-coplanar vertices.
+ The behavior is not specified for 3D polygons with non-coplanar vertices.
 \end_layout
 
 \begin_layout Standard
@@ -18227,8 +18422,8 @@ status collapsed
 Circles in 3D are represented by a 1-by-7 row vector containing the coordinates of the centroid,
  the radius,
  and three Euler angles describing the orientation of the circle.
- The three angles correspond to colatitude,
- azimut,
+ The three angles correspond to co-latitude,
+ azimuth,
  and rotation around normal angle (see section
 \begin_inset space ~
 \end_inset
@@ -18461,8 +18656,8 @@ status collapsed
 Ellipses in 3D are represented by a 1-by-9 row vector containing the coordinates of the centroid,
  the length of the three semi-axes,
  and three Euler angles describing the orientation of the ellipse.
- The three angles correspond to colatitude,
- azimut,
+ The three angles correspond to co-latitude,
+ azimuth,
  and rotation around normal angle (see section
 \begin_inset space ~
 \end_inset
@@ -18519,9 +18714,9 @@ literal "false"
 \end_inset
 
 .
- Include code from Levente Hunyadi
+ Includes code from Levente Hunyadi
 \begin_inset Foot
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Flex URL
@@ -18712,7 +18907,7 @@ Computes a Voronoi diagram
 \begin_inset Index gen
 range none
 pageformat default
-status open
+status collapsed
 
 \begin_layout Plain Layout
 
@@ -18997,7 +19192,7 @@ Ellipsoids are a generalization of spheres,
 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "subsec:Euler-Angles"
+reference "subsec:Euler-Angles-And-Rotations"
 plural "false"
 caps "false"
 noprefix "false"
@@ -19440,7 +19635,7 @@ oblateSurfaceArea
 
 \begin_layout Standard
 Computes the approximated surface area of an oblate ellipsoid,
- given its largest and smallest radiusses.
+ given its largest and smallest radii.
 \end_layout
 
 \begin_layout Minisec
@@ -19461,7 +19656,7 @@ prolateSurfaceArea
 
 \begin_layout Standard
 Computes the approximated surface area of a prolate ellipsoid,
- given its largest and smallest radiusses.
+ given its largest and smallest radii.
 \end_layout
 
 \begin_layout Subsubsection
@@ -20630,7 +20825,7 @@ Euler Angles and 3D rotations
 \begin_layout Standard
 \begin_inset CommandInset label
 LatexCommand label
-name "subsec:Euler-Angles"
+name "subsec:Euler-Angles-And-Rotations"
 
 \end_inset
 
@@ -20656,6 +20851,17 @@ Euler Angles
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Euler-Angles"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Euler Angles
 \begin_inset Index gen
 range none
 pageformat default
@@ -20677,11 +20883,7 @@ Euler angles
 
 \end_inset
 
-
-\end_layout
-
-\begin_layout Standard
-Euler Angles are defined by a series of three rotations along specific axes.
+ are defined by a series of three rotations along specific axes.
  Several definitions of Euler angles exist,
  depending on the axes and on the order rotations are performed,
  and if the rotation are performed in the global coordinate system,
@@ -20785,10 +20987,36 @@ nolink "false"
 
 \begin_layout Labeling
 \labelwidthstring 00.00.0000
-PHI is the azimut,
+PHI is the azimuth
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+azimuth
+\end_layout
+
+\end_inset
+
+,
  i.e.
  the angle of the projection on horizontal plane with the Ox axis,
- with value beween 0 and 180 degrees.
+ with value between 0 and 180 degrees.
 \end_layout
 
 \begin_layout Labeling
@@ -21044,6 +21272,10 @@ registration
 
 \end_layout
 
+\begin_layout Standard
+This sections describes functions that allows to register (superimpose) 3D geometric shapes.
+\end_layout
+
 \begin_layout Minisec
 registerPoints3d
 \begin_inset Index idx
@@ -21084,18 +21316,6 @@ affine
 
 \begin_layout Minisec
 registerPoints3d_icp
-\begin_inset Index gen
-range none
-pageformat default
-status collapsed
-
-\begin_layout Plain Layout
-Iterated Closest Point
-\end_layout
-
-\end_inset
-
-
 \begin_inset Index idx
 range none
 pageformat default
@@ -21117,7 +21337,19 @@ name "fun:registerPoints3d_icp"
 
 \end_inset
 
-Computes the rigid transform (composed of a translation and a rotation) that projects a set of points onto another one using the Iterated Closest Point (ICP) algorithm 
+Computes the rigid transform (composed of a translation and a rotation) that projects a set of points onto another one using the Iterated Closest Point
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+Iterated Closest Point
+\end_layout
+
+\end_inset
+
+ (ICP) algorithm 
 \begin_inset CommandInset citation
 LatexCommand citep
 key "Besl_1992_PAMI"
@@ -21126,7 +21358,7 @@ literal "false"
 \end_inset
 
 .
- Based on a previous work by Hans Martin Kjer and Jakob Wilm
+ The function is based on a previous work by Hans Martin Kjer and Jakob Wilm
 \begin_inset Foot
 status collapsed
 
@@ -21189,6 +21421,11 @@ transfo = registerPoints3d_icp(srcPts,
  nIters);
 \end_layout
 
+\begin_layout Plain Layout
+regPts = transformPoint(srcPts,
+ transfo);
+\end_layout
+
 \end_inset
 
 
@@ -21201,10 +21438,6 @@ alignment document
 wide false
 sideways false
 status open
-
-\begin_layout Plain Layout
-
-\end_layout
 
 \begin_layout Plain Layout
 \align center
@@ -21262,7 +21495,7 @@ registerPoints3d_affine
 \end_layout
 
 \begin_layout Standard
-Fits a 3D affine transform betwen two point sets using iterative algorithm.
+Fits a 3D affine transform between two point sets using iterative algorithm.
  Syntax is similar to that of registerPoints3d_icp,
  but provides less optional arguments:
 \begin_inset listings
@@ -25159,7 +25392,7 @@ mergeCoplanarFaces
 \begin_inset Quotes erd
 \end_inset
 
- option to merge the coplanar faces of the resuting meshes into polygons with arbitrary number of vertices.
+ option to merge the coplanar faces of the resulting meshes into polygons with arbitrary number of vertices.
 \end_layout
 
 \begin_layout Minisec
@@ -25192,7 +25425,33 @@ convex hull
 
 \begin_layout Standard
 Returns the unique minimal convex hull of a set of 3D points.
- It consists in merging the triangular coplanar faces of the convex hull,
+ It consists in merging the triangular coplanar
+\begin_inset Index gen
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+coplanar
+\end_layout
+
+\end_inset
+
+ faces of the convex hull,
  resulting in a mesh composed of polygonal faces with various numbers of vertices.
 \end_layout
 
@@ -26001,7 +26260,7 @@ intersectConvexPolyhedra
 \begin_inset Index gen
 range none
 pageformat default
-status open
+status collapsed
 
 \begin_layout Plain Layout
 intersection
@@ -27633,7 +27892,7 @@ mesh
 \end_layout
 
 \begin_layout Standard
-Comptes the equivalent ellipsoid with same moments as the given mesh.
+Computes the equivalent ellipsoid with same moments as the given mesh.
 \end_layout
 
 \begin_layout Subsection
@@ -27645,7 +27904,7 @@ Several functions allows to measure 3D intrinsic volumes,
  corresponding to volume,
  surface area,
  Euler number,
- or mean breadth (proportionnal to the integral of mean curvature along mesh).
+ or mean breadth (proportional to the integral of mean curvature along mesh).
  Some functions are dedicated to specific mesh types.
 \end_layout
 
@@ -28358,7 +28617,7 @@ First line contains the OFF string to mark the file type
 \begin_layout Itemize
 Second line contains the number of vertices,
  the number of faces,
- and optionnally the number of edges
+ and optionally the number of edges
 \end_layout
 
 \begin_layout Itemize
@@ -29628,7 +29887,7 @@ https://github.com/mattools/matGeom
 \end_layout
 
 \begin_layout Standard
-The project arborescence is as follow:
+The project organization is as follow:
 \end_layout
 
 \begin_layout Description
@@ -29797,7 +30056,7 @@ several sections describing usage,
 \end_layout
 
 \begin_layout Itemize
-if possible some exame of use
+if possible some example of use
 \end_layout
 
 \begin_layout Itemize
@@ -29814,7 +30073,7 @@ See Also
 
 \begin_layout Itemize
 some information,
- seperated from the main header,
+ separated from the main header,
  related to author and date of creation.
 \end_layout
 
@@ -29959,7 +30218,7 @@ function h = drawPoint(varargin)
 
 \begin_layout Standard
 Pre-formatted header files can be easily generated by using user-contributed functions,
- such as 
+ such as the 
 \begin_inset Quotes eld
 \end_inset
 
@@ -29967,7 +30226,7 @@ tedit
 \begin_inset Quotes erd
 \end_inset
 
- by Peter Bodin
+ function by Peter Bodin
 \begin_inset Foot
 status collapsed
 
